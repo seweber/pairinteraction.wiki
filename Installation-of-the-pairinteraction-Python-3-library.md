@@ -4,7 +4,7 @@ By installing a [pairinteraction software package for GNU/Linux](https://github.
 
 # Installation for Windows
 
-1. If not already done, download the [Windows version of the the pairinteraction software](https://github.com/seweber/pairinteraction/releases) and install it. For the following, we assume that it is installed to the location `C:\Program Files\pairinteraction`.
+1. If not already done, download the [Windows installer of the the pairinteraction software](https://github.com/seweber/pairinteraction/releases) and execute it. For the following, we assume that the software is installed to the location `C:\Program Files\pairinteraction`.
 
 2. We recommend using the Python 3 distribution [Miniconda](https://conda.io/miniconda.html) or [Anaconda](https://www.anaconda.com/distribution/). Then, the pairinteraction Python 3 library and its dependencies are installed by executing the following commands in the Anaconda command prompt:
         
@@ -16,16 +16,14 @@ By installing a [pairinteraction software package for GNU/Linux](https://github.
 
 # Installation for OS X
 
-1. If not already done, download the [OS X version of the the pairinteraction software](https://github.com/seweber/pairinteraction/releases) and install it. For the following, we assume that it is installed to the location `/Applications/pairinteraction.app`.
+1. If not already done, download the [OS X installer of the the pairinteraction software](https://github.com/seweber/pairinteraction/releases) and execute it. For the following, we assume that the software is installed to the location `/Applications/pairinteraction.app`.
 
 2. We recommend to use the Python 3 distribution [Miniconda](https://conda.io/miniconda.html) or [Anaconda](https://www.anaconda.com/distribution/). Then, the pairinteraction Python 3 library and its dependencies are installed by executing the following commands in the terminal:
         
         conda install numpy scipy pyzmq conda-build
 
-        conda develop "/Applications/pairinteraction.app/Contents/Resources"
+        conda develop /Applications/pairinteraction.app/Contents/Resources
 
-        install_name_tool -add_rpath $CONDA_PREFIX/lib "/Applications/pairinteraction.app/Contents/Resources/libpairinteraction/_picomplex.so"
+        ln -s $CONDA_PREFIX/lib/libpython3.6m.dylib /Applications/pairinteraction.app/Contents/Resources/libpairinteraction/libraries/Python
 
-        install_name_tool -add_rpath $CONDA_PREFIX/lib "/Applications/pairinteraction.app/Contents/Resources/libpairinteraction/_pireal.so"
-
-   Alternatively, without Miniconda or Anaconda, you can install the dependencies `numpy`, `scipy`, and `pyzmq` manually and copy or link the folder `/Applications/pairinteraction.app/Contents/Resources/libpairinteraction` to the Python package search path. You have to use `install_name_tool` accordingly.
+   Alternatively, without Miniconda or Anaconda, you can install the dependencies `numpy`, `scipy`, and `pyzmq` manually and copy or link the folder `/Applications/pairinteraction.app/Contents/Resources/libpairinteraction` to the Python package search path. In addition, you have to link the Python dylib to `libpairinteraction/libraries/Python`.
