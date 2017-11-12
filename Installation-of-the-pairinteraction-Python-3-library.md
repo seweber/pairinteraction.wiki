@@ -8,7 +8,7 @@ By installing a [pairinteraction software package for GNU/Linux](https://github.
 
 2. We recommend using the Python 3 distribution [Miniconda](https://conda.io/miniconda.html) or [Anaconda](https://www.anaconda.com/distribution/). Then, the pairinteraction Python 3 library and its dependencies are installed by executing the following commands in the Anaconda command prompt:
         
-        conda install numpy scipy pyzmq conda-build
+        conda install numpy scipy pyzmq matplotlib conda-build
 
         conda develop "C:\Program Files\pairinteraction"
 
@@ -20,7 +20,7 @@ By installing a [pairinteraction software package for GNU/Linux](https://github.
 
 2. We recommend to use the Python 3 distribution [Miniconda](https://conda.io/miniconda.html) or [Anaconda](https://www.anaconda.com/distribution/). Then, the pairinteraction Python 3 library and its dependencies are installed by executing the following commands in the terminal:
         
-        conda install numpy scipy pyzmq conda-build
+        conda install numpy scipy pyzmq matplotlib conda-build
 
         conda develop /Applications/pairinteraction.app/Contents/Resources
 
