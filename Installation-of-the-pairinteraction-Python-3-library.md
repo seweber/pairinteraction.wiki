@@ -1,4 +1,4 @@
-The pairinteraction program comes with a Python 3 library wich can be installed under the most popular operation systems. Note that we recommend using a Python 3.6 distribution together with the pairinteraction library. Older Python distributions might not work.
+The pairinteraction program comes with a Python 3 library wich can be installed under the most popular operating systems. Note that we recommend using a Python 3.6 distribution. Older Python distributions might not work together with the pairinteraction library.
 
 # Installation for GNU/Linux
 
