@@ -1,3 +1,5 @@
+The pairinteraction program comes with a Python 3 library wich can be installed under the most popular operation systems. Note that we recommend using a Python 3.6 distribution together with the pairinteraction library. Older Python distributions might not work.
+
 # Installation for GNU/Linux
 
 By installing a [pairinteraction software package for GNU/Linux](https://github.com/seweber/pairinteraction/releases), the pairinteraction Python 3 library gets installed as well. Everything should work out-of-the-box.
@@ -6,7 +8,7 @@ By installing a [pairinteraction software package for GNU/Linux](https://github.
 
 1. If not already done, download the [Windows installer of the the pairinteraction software](https://github.com/seweber/pairinteraction/releases) and execute it. For the following, we assume that the software is installed to the location `C:\Program Files\pairinteraction`.
 
-2. We recommend using the Python 3 distribution [Miniconda](https://conda.io/miniconda.html) or [Anaconda](https://www.anaconda.com/distribution/). Then, the pairinteraction Python 3 library and its dependencies are installed by executing the following commands in the Anaconda command prompt:
+2. We recommend using the Python 3.6 distribution [Miniconda](https://conda.io/miniconda.html) or [Anaconda](https://www.anaconda.com/distribution/). Then, the pairinteraction Python 3 library and its dependencies are installed by executing the following commands in the Anaconda command prompt:
         
         conda install numpy scipy pyzmq matplotlib conda-build
 
@@ -18,12 +20,12 @@ By installing a [pairinteraction software package for GNU/Linux](https://github.
 
 1. If not already done, download the [OS X installer of the the pairinteraction software](https://github.com/seweber/pairinteraction/releases) and execute it. For the following, we assume that the software is installed to the location `/Applications/pairinteraction.app`.
 
-2. We recommend to use the Python 3 distribution [Miniconda](https://conda.io/miniconda.html) or [Anaconda](https://www.anaconda.com/distribution/). Then, the pairinteraction Python 3 library and its dependencies are installed by executing the following commands in the terminal:
+2. We recommend to use the Python 3.6 distribution [Miniconda](https://conda.io/miniconda.html) or [Anaconda](https://www.anaconda.com/distribution/). Then, the pairinteraction Python 3 library and its dependencies are installed by executing the following commands in the terminal:
         
         conda install numpy scipy pyzmq matplotlib conda-build
 
         conda develop /Applications/pairinteraction.app/Contents/Resources
 
-        ln -s $CONDA_PREFIX/lib/libpython3.6m.dylib /Applications/pairinteraction.app/Contents/Resources/libpairinteraction/libraries/Python
+        ln -s $CONDA_PREFIX/lib/libpython3.6m.dylib /Applications/pairinteraction.app/Contents/Resources/libpairinteraction/libraries/libpython3.6m.dylib
 
    Alternatively, without Miniconda or Anaconda, you can install the dependencies `numpy`, `scipy`, and `pyzmq` manually and copy or link the folder `/Applications/pairinteraction.app/Contents/Resources/libpairinteraction` to the Python package search path. In addition, you have to link the Python dylib to `libpairinteraction/libraries/Python`.
